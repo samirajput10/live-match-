@@ -1,8 +1,6 @@
 import {VideoPlayer} from '@/components/video-player';
-import {ChannelGuide} from '@/components/channel-guide';
 import {AiRecommendations} from '@/components/ai-recommendations';
-import {Tabs, TabsContent, TabsList, TabsTrigger} from '@/components/ui/tabs';
-import {Tv, Sparkles} from 'lucide-react';
+import {Sparkles} from 'lucide-react';
 
 export default function Home() {
   return (
@@ -28,24 +26,15 @@ export default function Home() {
       </main>
 
       <aside className="flex h-[50vh] w-full shrink-0 flex-col border-t border-border md:h-screen md:w-[400px] md:border-l md:border-t-0">
-        <Tabs defaultValue="guide" className="flex h-full flex-col">
-          <TabsList className="m-2 grid w-full grid-cols-2">
-            <TabsTrigger value="guide">
-              <Tv className="mr-2 h-4 w-4" />
-              Guide
-            </TabsTrigger>
-            <TabsTrigger value="ai">
-              <Sparkles className="mr-2 h-4 w-4" />
-              AI Recs
-            </TabsTrigger>
-          </TabsList>
-          <TabsContent value="guide" className="mt-0 flex-1 overflow-auto data-[state=inactive]:hidden">
-            <ChannelGuide />
-          </TabsContent>
-          <TabsContent value="ai" className="mt-0 flex-1 overflow-auto data-[state=inactive]:hidden">
-            <AiRecommendations />
-          </TabsContent>
-        </Tabs>
+        <div className="flex items-center justify-center p-2">
+          <h2 className="flex items-center gap-2 text-lg font-semibold">
+            <Sparkles className="mr-2 h-4 w-4" />
+            AI Recs
+          </h2>
+        </div>
+        <div className="flex-1 overflow-auto">
+          <AiRecommendations />
+        </div>
       </aside>
     </div>
   );
