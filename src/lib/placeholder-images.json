@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "the-crown",
+      "description": "Poster for The Crown",
+      "imageUrl": "https://images.unsplash.com/photo-1513043307010-22d3c51d93f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cm95YWwlMjBkcmFtYXxlbnwwfHx8fDE3NjI0NTMxOTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "royal drama"
+    },
+    {
+      "id": "the-mandalorian",
+      "description": "Poster for The Mandalorian",
+      "imageUrl": "https://images.unsplash.com/photo-1662426589474-879d71d34ea4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzcGFjZSUyMHdlc3Rlcm58ZW58MHx8fHwxNzYyNDUzMTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space western"
+    },
+    {
+      "id": "stranger-things",
+      "description": "Poster for Stranger Things",
+      "imageUrl": "https://images.unsplash.com/photo-1546185058-592ead754d27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2ktZmklMjBob3Jyb3J8ZW58MHx8fHwxNzYyNDUzMTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi horror"
+    },
+    {
+      "id": "the-witcher",
+      "description": "Poster for The Witcher",
+      "imageUrl": "https://images.unsplash.com/photo-1761325684397-b91138faca5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYW50YXN5JTIwbW9uc3RlcnxlbnwwfHx8fDE3NjI0MzYwNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy monster"
+    },
+    {
+      "id": "breaking-bad",
+      "description": "Poster for Breaking Bad",
+      "imageUrl": "https://images.unsplash.com/photo-1760954185892-86d343ae2433?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjcmltZSUyMGRyYW1hfGVufDB8fHx8MTc2MjQ1MzE5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crime drama"
+    },
+    {
+      "id": "game-of-thrones",
+      "description": "Poster for Game of Thrones",
+      "imageUrl": "https://images.unsplash.com/photo-1705352179116-ebe5efc8c6fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYW50YXN5JTIwZXBpY3xlbnwwfHx8fDE3NjI0MjYxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy epic"
+    },
+    {
+      "id": "black-mirror",
+      "description": "Poster for Black Mirror",
+      "imageUrl": "https://images.unsplash.com/photo-1755963969542-532056290459?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkeXN0b3BpYW4lMjBzY2ktZml8ZW58MHx8fHwxNzYyNDA4MTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dystopian sci-fi"
+    }
+  ]
 }
